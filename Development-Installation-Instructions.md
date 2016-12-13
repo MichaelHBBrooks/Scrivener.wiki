@@ -54,5 +54,5 @@ C/C++ Build -> Settings -> GCC C++ Compiler -> Dialect
 
 Language standard: ISO C++11
 
-##Confugration Complete
+##Configuration Complete
 If these instructions are incomplete, pester Michael Brooks to refine them.
