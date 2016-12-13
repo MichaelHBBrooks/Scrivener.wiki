@@ -1,6 +1,3 @@
-
-
-# Development Installation Instructions
 You don't need to follow this to the letter, but if you end up with a problem and you're deviating from the path, it's your own fault.
 
 ##Install Eclipse with C++
